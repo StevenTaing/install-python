@@ -46,10 +46,12 @@
 
 ### 2. Open Environment Variables
 - Press **Win + R**, type `sysdm.cpl`, and hit Enter.
+
 ![Run](images/Screenshot-3.png)
 - In the **System Properties** window:
   - Go to the **Advanced** tab.
   - Click **Environment Variables**.
+
 ![Environment Variables](images/Screenshot-4.png)
 
 ### 3. Edit PATH Variable
@@ -57,6 +59,7 @@
 - Select it and click **Edit**.
 - In the **Edit Environment Variable** window:
   - Click **New**.
+  
 ![Add New Environment](images/Screenshot-5.png)
   - Paste the Python installation path (e.g., `C:\Users\<YourUsername>\AppData\Local\Programs\Python\Python3x`).
   - Also add the **Scripts** folder path:
